@@ -1,0 +1,8 @@
+publisher:
+
+  rate: 100 # [Hz]
+  width: 30
+  height: 30
+  method: 1 # {0 = by value, 1 = by unique ptr}
+
+  n_pubs: 100

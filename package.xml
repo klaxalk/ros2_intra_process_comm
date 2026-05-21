@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<package format="2">
+  
+  <name>ros2_intra_process_comm</name>
+  <version>2.0.0</version>
+  <description>ros2_intra_process_comm</description>
+
+  <author email="tomas.baca@fel.cvut.cz">Tomas Baca</author>
+  <maintainer email="tomas.baca@fel.cvut.cz">Tomas Baca</maintainer>
+
+  <license>BSD 3-Clause</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>rclcpp_components</depend>
+  <depend>mavros_msgs</depend>
+  <depend>mrs_lib</depend>
+  <depend>launch</depend>
+  <depend>launch_ros</depend>
+  <depend>std_srvs</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+
+</package>
